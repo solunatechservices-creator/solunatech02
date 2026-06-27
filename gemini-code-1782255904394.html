@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soluna Tech Services | Stop Paying High Electric Bills</title>
+    <meta name="description" content="Take control of your energy costs and secure your property. Soluna Tech Services offers premium Solar and CCTV installations across Luzon.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#0F203C', 
+                            amber: '#E89C1E', 
+                            light: '#f8fafc'
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 20px 40px -15px rgba(0,0,0,0.05)',
+                        'glow': '0 0 25px rgba(232, 156, 30, 0.4)'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-brand-light text-slate-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-lg shadow-sm z-50 transition-all duration-300 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 md:h-24 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <a href="#home" class="transform hover:scale-105 transition-transform duration-300">
+                    <img src="ChatGPT Image Jun 22, 2026, 12_27_03 PM.png" alt="Soluna Tech Services Logo" class="h-12 md:h-16 w-auto object-contain">
+                </a>
+            </div>
+            
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex space-x-8 font-bold text-sm xl:text-base">
+                <a href="#home" class="text-brand-navy hover:text-brand-amber transition-colors relative group">
+                    Home
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-amber transition-all group-hover:w-full"></span>
+                </a>
+                <a href="#services" class="text-brand-navy hover:text-brand-amber transition-colors relative group">
+                    Our Solutions
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-amber transition-all group-hover:w-full"></span>
+                </a>
+                <a href="#process" class="text-brand-navy hover:text-brand-amber transition-colors relative group">
+                    The Process
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-amber transition-all group-hover:w-full"></span>
+                </a>
+                <a href="#calculator" class="text-brand-navy hover:text-brand-amber transition-colors relative group">
+                    Savings Calculator
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-amber transition-all group-hover:w-full"></span>
+                </a>
+            </nav>
+
+            <div class="hidden md:block">
+                <a href="#contact" class="bg-gradient-to-r from-brand-amber to-yellow-400 hover:from-yellow-400 hover:to-brand-amber text-brand-navy px-7 py-3 rounded-full font-extrabold transition-all shadow-md hover:shadow-glow transform hover:-translate-y-1 inline-block animate-pulse" style="animation-duration: 3s;">
+                    Claim Free Assessment
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="lg:hidden text-brand-navy focus:outline-none text-2xl hover:text-brand-amber transition-colors">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-100 px-4 pt-2 pb-6 space-y-2 shadow-lg absolute w-full">
+            <a href="#home" class="block py-3 px-4 rounded-lg text-brand-navy font-bold hover:bg-brand-amber/10 hover:text-brand-amber transition-colors">Home</a>
+            <a href="#services" class="block py-3 px-4 rounded-lg text-brand-navy font-bold hover:bg-brand-amber/10 hover:text-brand-amber transition-colors">Our Solutions</a>
+            <a href="#process" class="block py-3 px-4 rounded-lg text-brand-navy font-bold hover:bg-brand-amber/10 hover:text-brand-amber transition-colors">The Process</a>
+            <a href="#calculator" class="block py-3 px-4 rounded-lg text-brand-navy font-bold hover:bg-brand-amber/10 hover:text-brand-amber transition-colors">Savings Calculator</a>
+            <a href="#contact" class="block mt-4 py-3 px-4 text-center bg-brand-amber text-brand-navy rounded-lg font-extrabold shadow-md">Claim Free Assessment</a>
+        </div>
+    </header>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/639610810538" target="_blank" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-4xl shadow-2xl hover:scale-110 hover:shadow-glow transition-all duration-300 animate-bounce" style="animation-duration: 2.5s;">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Persuasive Hero Section -->
+    <section id="home" class="pt-40 pb-24 md:pt-52 md:pb-40 bg-brand-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=2000&auto=format&fit=crop')] bg-cover bg-center opacity-20 mix-blend-overlay"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-navy via-brand-navy/95 to-transparent"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl" data-aos="fade-up" data-aos-duration="1000">
+                <span class="inline-flex items-center bg-red-500 text-white font-bold text-xs md:text-sm tracking-wider uppercase px-4 py-2 rounded-full mb-6 shadow-lg shadow-red-500/30">
+                    <i class="fas fa-exclamation-triangle mr-2"></i> Electricity Rates Are Rising in Luzon
+                </span>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                    Stop Paying High Electric Bills. <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-amber to-yellow-300">Protect What Matters Most.</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-200 mb-10 max-w-2xl leading-relaxed font-light">
+                    Transform your home or business into a smart, secure, and self-sustaining powerhouse. High-efficiency solar and cutting-edge CCTV installations designed for maximum ROI and absolute peace of mind.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-5">
+                    <a href="#calculator" class="bg-gradient-to-r from-brand-amber to-yellow-500 hover:from-yellow-400 hover:to-brand-amber text-brand-navy px-8 py-4 rounded-full font-extrabold text-center transition-all shadow-glow hover:scale-105 text-lg">
+                        Calculate Your Savings <i class="fas fa-calculator ml-2"></i>
+                    </a>
+                    <a href="#contact" class="border-2 border-brand-amber/50 bg-white/5 text-white hover:bg-brand-amber hover:border-brand-amber hover:text-brand-navy px-8 py-4 rounded-full font-bold text-center transition-all hover:scale-105 backdrop-blur-sm text-lg">
+                        Secure Your Property
+                    </a>
+                </div>
+                
+                <div class="mt-10 flex items-center gap-6 text-sm text-gray-400 font-medium">
+                    <span class="flex items-center"><i class="fas fa-check-circle text-brand-amber mr-2"></i> Guaranteed ROI</span>
+                    <span class="flex items-center"><i class="fas fa-check-circle text-brand-amber mr-2"></i> Certified Engineers</span>
+                    <span class="flex items-center"><i class="fas fa-check-circle text-brand-amber mr-2"></i> Luzon-Wide Service</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Wait? Pain vs Solution Section -->
+    <section class="py-12 bg-brand-amber text-brand-navy">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-brand-navy/20">
+                <div class="p-4" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-3xl font-extrabold mb-2 text-brand-navy">₱0</h3>
+                    <p class="font-bold text-brand-navy/80">Money Wasted on Renting Power</p>
+                </div>
+                <div class="p-4" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-3xl font-extrabold mb-2 text-brand-navy">24/7</h3>
+                    <p class="font-bold text-brand-navy/80">Unblinking Security Coverage</p>
+                </div>
+                <div class="p-4" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-3xl font-extrabold mb-2 text-brand-navy">100%</h3>
+                    <p class="font-bold text-brand-navy/80">Dedicated After-Sales Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-20" data-aos="fade-up">
+            <span class="text-brand-amber font-extrabold tracking-wider uppercase text-sm mb-2 block">Premium Solutions</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-brand-navy mb-6">Invest in Independence & Security</h2>
+            <div class="w-24 h-1.5 bg-gradient-to-r from-brand-amber to-yellow-400 mx-auto rounded-full mb-6"></div>
+            <p class="text-gray-600 text-lg">Every month you wait is money lost to the grid and a risk taken on your security. It’s time to upgrade your infrastructure.</p>
+        </div>
+
+        <div class="space-y-28">
+            <!-- Solar Power Service -->
+            <div class="flex flex-col lg:flex-row items-center gap-12" data-aos="fade-up" data-aos-duration="800">
+                <div class="lg:w-1/2 w-full rounded-3xl overflow-hidden shadow-2xl relative group">
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop" alt="Solar Installation" class="w-full h-[450px] object-cover transform group-hover:scale-105 transition-transform duration-700 ease-in-out">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-navy/90 via-brand-navy/40 to-transparent"></div>
+                    <div class="absolute bottom-8 left-8 right-8">
+                        <div class="bg-brand-amber text-brand-navy text-xs font-bold uppercase tracking-widest px-3 py-1 rounded inline-block mb-3">High ROI</div>
+                        <h3 class="text-white text-3xl font-bold">Solar Power Systems</h3>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <h3 class="text-3xl font-extrabold text-brand-navy mb-5">Slash Your Electric Bills by up to 70%</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">
+                        Why continue renting expensive, unreliable electricity when you can generate your own? A custom-designed solar power system from Soluna turns your unused roof space into a high-yield asset that pays for itself.
+                    </p>
+                    <ul class="space-y-4 mb-8 bg-white p-6 rounded-2xl shadow-soft border border-gray-100">
+                        <li class="flex items-start text-gray-800 font-medium">
+                            <i class="fas fa-arrow-trend-down text-green-500 text-xl mr-4 mt-0.5"></i> 
+                            <div><span class="font-bold text-brand-navy block">Immediate Financial Relief</span> Stop fearing your monthly utility bill. Lock in your energy costs today.</div>
+                        </li>
+                        <li class="flex items-start text-gray-800 font-medium">
+                            <i class="fas fa-home text-brand-amber text-xl mr-4 mt-0.5"></i> 
+                            <div><span class="font-bold text-brand-navy block">Increase Property Value</span> Homes and businesses equipped with solar sell faster and at premium prices.</div>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="inline-flex items-center justify-center bg-brand-navy hover:bg-brand-amber text-white hover:text-brand-navy font-bold py-3.5 px-8 rounded-xl transition-all shadow-lg transform hover:-translate-y-1">
+                        Get Your Free Solar Proposal &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- CCTV Service -->
+            <div class="flex flex-col lg:flex-row-reverse items-center gap-12" data-aos="fade-up" data-aos-duration="800">
+                <div class="lg:w-1/2 w-full rounded-3xl overflow-hidden shadow-2xl relative group">
+                    <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?q=80&w=1000&auto=format&fit=crop" alt="CCTV Surveillance Installation" class="w-full h-[450px] object-cover transform group-hover:scale-105 transition-transform duration-700 ease-in-out">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-navy/90 via-brand-navy/40 to-transparent"></div>
+                    <div class="absolute bottom-8 left-8 right-8">
+                        <div class="bg-red-500 text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded inline-block mb-3">Zero Blind Spots</div>
+                        <h3 class="text-white text-3xl font-bold">CCTV Surveillance Systems</h3>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <h3 class="text-3xl font-extrabold text-brand-navy mb-5">Deter Threats Before They Happen</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">
+                        Don't leave your family, property, or business assets vulnerable. We design military-grade, high-definition surveillance networks that let you monitor your property in real-time from your smartphone, anywhere in the world.
+                    </p>
+                    <ul class="space-y-4 mb-8 bg-white p-6 rounded-2xl shadow-soft border border-gray-100">
+                        <li class="flex items-start text-gray-800 font-medium">
+                            <i class="fas fa-mobile-alt text-brand-amber text-xl mr-4 mt-0.5"></i> 
+                            <div><span class="font-bold text-brand-navy block">Remote Peace of Mind</span> Check in on your loved ones or business operations 24/7 via mobile app.</div>
+                        </li>
+                        <li class="flex items-start text-gray-800 font-medium">
+                            <i class="fas fa-eye text-brand-amber text-xl mr-4 mt-0.5"></i> 
+                            <div><span class="font-bold text-brand-navy block">Crystal Clear Evidence</span> High-definition night vision cameras ensure absolute clarity, deterring criminal activity instantly.</div>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="inline-flex items-center justify-center bg-brand-navy hover:bg-brand-amber text-white hover:text-brand-navy font-bold py-3.5 px-8 rounded-xl transition-all shadow-lg transform hover:-translate-y-1">
+                        Secure My Property Now &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Engineering Service -->
+            <div class="flex flex-col lg:flex-row items-center gap-12" data-aos="fade-up" data-aos-duration="800">
+                <div class="lg:w-1/2 w-full rounded-3xl overflow-hidden shadow-2xl relative group">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1000&auto=format&fit=crop" alt="Residential Construction and Engineering" class="w-full h-[450px] object-cover transform group-hover:scale-105 transition-transform duration-700 ease-in-out">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-navy/90 via-brand-navy/40 to-transparent"></div>
+                    <div class="absolute bottom-8 left-8 right-8">
+                        <div class="bg-gray-200 text-brand-navy text-xs font-bold uppercase tracking-widest px-3 py-1 rounded inline-block mb-3">Structural Integrity</div>
+                        <h3 class="text-white text-3xl font-bold">Civil & Structural Works</h3>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <h3 class="text-3xl font-extrabold text-brand-navy mb-5">Flawless Engineering & Construction</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">
+                        A great system requires a solid foundation. Whether you need a stronger roof to support heavy solar panels or a complete space extension, our certified engineers guarantee structural perfection that lasts decades.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                        <div class="bg-white p-4 rounded-xl border-l-4 border-brand-amber shadow-sm">
+                            <h4 class="font-bold text-brand-navy mb-1"><i class="fas fa-hard-hat text-brand-amber mr-2"></i> Re-Roofing</h4>
+                            <p class="text-sm text-gray-500">Weather-proofing & structural upgrades.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border-l-4 border-brand-amber shadow-sm">
+                            <h4 class="font-bold text-brand-navy mb-1"><i class="fas fa-hammer text-brand-amber mr-2"></i> Renovation</h4>
+                            <p class="text-sm text-gray-500">Space extensions and complete fit-outs.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border-l-4 border-brand-amber shadow-sm sm:col-span-2">
+                            <h4 class="font-bold text-brand-navy mb-1"><i class="fas fa-paint-roller text-brand-amber mr-2"></i> Paint Works</h4>
+                            <p class="text-sm text-gray-500">Premium protective coatings for longevity and pristine aesthetics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solar Installation Flowchart Section -->
+    <section id="process" class="py-24 bg-gray-50 relative border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <span class="bg-brand-amber/10 text-brand-amber font-extrabold tracking-wider uppercase text-xs px-3 py-1 rounded-full mb-4 inline-block" data-aos="fade-up">Zero-Hassle Transition</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-brand-navy mb-4" data-aos="fade-up" data-aos-delay="100">Our Solar Installation Process</h2>
+            <p class="text-gray-600 text-lg mb-16 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">From evaluating your first electric bill to flipping the switch on your new system, we handle everything with precision and speed.</p>
+            
+            <!-- Flowchart Container -->
+            <div class="relative flex flex-col md:flex-row justify-between items-start w-full gap-6 lg:gap-8">
+                
+                <!-- Connecting Line (Desktop Only) -->
+                <div class="hidden md:block absolute top-[45px] left-[10%] right-[10%] h-1.5 bg-gradient-to-r from-brand-amber/20 via-brand-amber to-brand-amber/20 z-0 rounded-full"></div>
+
+                <!-- Step 1 -->
+                <div class="relative z-10 flex-1 flex flex-col items-center bg-white p-8 rounded-3xl shadow-xl border-t-8 border-brand-navy w-full transform hover:-translate-y-3 transition-all duration-300" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="w-24 h-24 bg-brand-navy text-brand-amber rounded-full flex items-center justify-center text-3xl font-extrabold mb-6 shadow-glow border-4 border-white">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <span class="text-brand-amber font-bold text-sm uppercase tracking-widest mb-1">Step 1</span>
+                    <h4 class="font-extrabold text-xl text-brand-navy mb-3">Consultation</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">We analyze your monthly electricity bill and conduct a free site assessment to determine the exact system size needed to eliminate your high costs.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative z-10 flex-1 flex flex-col items-center bg-white p-8 rounded-3xl shadow-xl border-t-8 border-brand-navy w-full transform hover:-translate-y-3 transition-all duration-300 mt-8 md:mt-0" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="w-24 h-24 bg-brand-navy text-brand-amber rounded-full flex items-center justify-center text-3xl font-extrabold mb-6 shadow-glow border-4 border-white">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <span class="text-brand-amber font-bold text-sm uppercase tracking-widest mb-1">Step 2</span>
+                    <h4 class="font-extrabold text-xl text-brand-navy mb-3">System Design</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">Our certified engineers create a custom electrical layout and roof-mounting plan, meticulously designed to maximize sunlight absorption and ROI.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative z-10 flex-1 flex flex-col items-center bg-white p-8 rounded-3xl shadow-xl border-t-8 border-brand-amber w-full transform hover:-translate-y-3 transition-all duration-300 mt-8 md:mt-0 relative overflow-hidden" data-aos="zoom-in" data-aos-delay="300">
+                    <!-- Highlight effect -->
+                    <div class="absolute inset-0 bg-brand-amber/5 z-0"></div>
+                    <div class="w-24 h-24 bg-brand-amber text-brand-navy rounded-full flex items-center justify-center text-3xl font-extrabold mb-6 shadow-glow border-4 border-white relative z-10">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <span class="text-brand-amber font-bold text-sm uppercase tracking-widest mb-1 relative z-10">Step 3</span>
+                    <h4 class="font-extrabold text-xl text-brand-navy mb-3 relative z-10">Installation</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed relative z-10">Our expert technicians execute the installation swiftly and safely, ensuring rigorous structural integrity and strict compliance with electrical standards.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative z-10 flex-1 flex flex-col items-center bg-white p-8 rounded-3xl shadow-xl border-t-8 border-green-500 w-full transform hover:-translate-y-3 transition-all duration-300 mt-8 md:mt-0" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="w-24 h-24 bg-green-500 text-white rounded-full flex items-center justify-center text-4xl font-extrabold mb-6 shadow-lg shadow-green-500/40 border-4 border-white">
+                        <i class="fas fa-check-double"></i>
+                    </div>
+                    <span class="text-green-500 font-bold text-sm uppercase tracking-widest mb-1">Step 4</span>
+                    <h4 class="font-extrabold text-xl text-brand-navy mb-3">After Sales Support</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">We don't just build and leave. We provide system testing, app monitoring training, and rapid response maintenance to guarantee decades of free energy.</p>
+                </div>
+
+            </div>
+            
+            <div class="mt-16" data-aos="fade-up">
+                 <a href="#contact" class="bg-brand-navy hover:bg-gray-800 text-white px-10 py-4 rounded-full font-bold transition-all shadow-xl hover:shadow-2xl transform hover:scale-105 inline-block text-lg">
+                    Schedule Your Step 1 Consultation Now &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Solar Calculator -->
+    <section id="calculator" class="py-24 bg-brand-navy text-white relative">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#E89C1E_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-aos="zoom-in">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-extrabold mb-6 text-white leading-tight">Stop Guessing. <br><span class="text-brand-amber">See Your Savings.</span></h2>
+                    <p class="text-gray-300 mb-8 text-lg leading-relaxed">Input your average monthly electric bill to reveal exactly how much money you are losing to the grid, and how much Soluna Tech Services can put back into your pocket.</p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center text-gray-300"><i class="fas fa-check text-green-400 text-xl mr-3"></i> ROI typically within 3 to 5 years</li>
+                        <li class="flex items-center text-gray-300"><i class="fas fa-check text-green-400 text-xl mr-3"></i> Protect yourself from yearly rate hikes</li>
+                        <li class="flex items-center text-gray-300"><i class="fas fa-check text-green-400 text-xl mr-3"></i> Increase the valuation of your property</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white text-slate-800 p-8 md:p-10 rounded-3xl shadow-2xl border-t-8 border-brand-amber">
+                    <label class="block text-left text-sm font-bold text-brand-navy mb-3 uppercase tracking-wider" for="billInput">Your Average Monthly Bill (₱)</label>
+                    <div class="flex items-center mb-8">
+                        <span class="bg-gray-50 border border-gray-300 border-r-0 px-5 py-4 rounded-l-xl font-bold text-gray-500 text-xl">₱</span>
+                        <input type="number" id="billInput" placeholder="e.g. 8000" class="w-full px-5 py-4 border border-gray-300 rounded-r-xl focus:outline-none focus:ring-2 focus:ring-brand-amber focus:border-transparent text-2xl font-bold transition-all">
+                    </div>
+                    
+                    <button onclick="calculateSavings()" class="w-full bg-gradient-to-r from-brand-amber to-yellow-500 hover:from-yellow-400 hover:to-brand-amber text-brand-navy font-extrabold py-5 rounded-xl transition-all text-xl shadow-glow transform hover:-translate-y-1 mb-6 uppercase tracking-wide">
+                        Calculate My ROI Now
+                    </button>
+
+                    <div id="calcResultBox" class="hidden bg-green-50 border-2 border-green-200 p-6 rounded-2xl text-left transform transition-all">
+                        <h4 class="font-extrabold text-green-800 text-xl mb-3 flex items-center">
+                            <i class="fas fa-coins text-green-600 mr-3"></i> Estimated Monthly Savings
+                        </h4>
+                        <p id="calcResult" class="text-gray-800 text-lg leading-relaxed"></p>
+                        <a href="#contact" class="mt-4 block text-center bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-lg transition-colors">
+                            Claim This Deal
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Form Section (High Conversion Layout) -->
+    <section id="contact" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+            
+            <div class="lg:col-span-5 flex flex-col justify-center" data-aos="fade-right">
+                <span class="text-brand-amber font-extrabold tracking-wider uppercase text-sm mb-2 block">Take Action</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-brand-navy mb-6">Ready to Take Control?</h2>
+                <div class="w-20 h-1.5 bg-gradient-to-r from-brand-amber to-yellow-400 mb-8 rounded-full"></div>
+                <p class="text-gray-600 mb-10 leading-relaxed text-lg font-medium">
+                    Do not wait for another rate hike or a security breach. Contact us today for a <span class="text-brand-navy font-bold border-b-2 border-brand-amber">Free Priority Assessment</span>.
+                </p>
+                
+                <div class="space-y-6">
+                    <a href="https://wa.me/639610810538" target="_blank" class="flex items-center gap-5 group cursor-pointer bg-white p-4 rounded-2xl shadow-soft border border-gray-100 hover:border-[#25D366] transition-all">
+                        <div class="w-16 h-16 bg-[#25D366]/10 text-[#25D366] rounded-xl flex items-center justify-center text-3xl group-hover:bg-[#25D366] group-hover:text-white transition-all transform group-hover:scale-105">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-500 font-bold uppercase tracking-wider mb-1">Fastest Response</p>
+                            <h4 class="font-extrabold text-brand-navy text-xl group-hover:text-[#25D366] transition-colors">+63 961 081 0538</h4>
+                        </div>
+                    </a>
+
+                    <div class="flex items-center gap-5 bg-white p-4 rounded-2xl shadow-soft border border-gray-100">
+                        <div class="w-16 h-16 bg-brand-navy/5 text-brand-navy rounded-xl flex items-center justify-center text-2xl">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-500 font-bold uppercase tracking-wider mb-1">Direct Lines</p>
+                            <h4 class="font-extrabold text-brand-navy text-lg">+63 961 081 0538</h4>
+                            <h4 class="font-extrabold text-brand-navy text-lg">+63 961 603 4332</h4>
+                        </div>
+                    </div>
+                    
+                    <a href="mailto:solunatechservices@gmail.com" class="flex items-center gap-5 group cursor-pointer bg-white p-4 rounded-2xl shadow-soft border border-gray-100 hover:border-red-500 transition-all">
+                        <div class="w-16 h-16 bg-red-500/10 text-red-500 rounded-xl flex items-center justify-center text-2xl group-hover:bg-red-500 group-hover:text-white transition-all transform group-hover:scale-105">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-500 font-bold uppercase tracking-wider mb-1">Email Us</p>
+                            <h4 class="font-bold text-brand-navy text-md group-hover:text-red-500 transition-colors break-all">solunatechservices@gmail.com</h4>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Auto-Routing Lead Capture Form -->
+            <div class="lg:col-span-7" data-aos="fade-left">
+                <div class="bg-white p-8 md:p-12 rounded-3xl shadow-2xl border-4 border-gray-50 relative overflow-hidden">
+                    <!-- Urgent Banner -->
+                    <div class="absolute top-6 -right-12 bg-red-500 text-white text-xs font-bold uppercase tracking-widest px-12 py-1 transform rotate-45 shadow-md">Limited Slots</div>
+                    
+                    <div class="relative z-10">
+                        <h3 class="text-3xl font-extrabold text-brand-navy mb-2">Claim Your Free Assessment</h3>
+                        <p class="text-gray-500 mb-8 font-medium">Fill out this quick form. Our engineers will review your request and reach out immediately.</p>
+                        
+                        <form id="quoteForm" onsubmit="handleFormSubmit(event)" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wide mb-2">Full Name <span class="text-red-500">*</span></label>
+                                    <input type="text" id="formName" required class="w-full px-5 py-4 rounded-xl border-2 border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:border-brand-amber transition-all font-medium">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-gray-600 uppercase tracking-wide mb-2">Location (City/Province) <span class="text-red-500">*</span></label>
+                                    <input type="text" id="formLocation" placeholder="e.g., Cavite" required class="w-full px-5 py-4 rounded-xl border-2 border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:border-brand-amber transition-all font-medium">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-600 uppercase tracking-wide mb-2">Priority Service Needed <span class="text-red-500">*</span></label>
+                                <select id="formService" required class="w-full px-5 py-4 rounded-xl border-2 border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:border-brand-amber transition-all appearance-none cursor-pointer font-medium text-brand-navy">
+                                    <option value="">-- Tap to Select --</option>
+                                    <option value="Solar Power System Installation">Solar Power System Installation (Save on Bills)</option>
+                                    <option value="CCTV Surveillance Systems">CCTV Surveillance Systems (Enhance Security)</option>
+                                    <option value="Engineering: Re-Roofing">Engineering: Re-Roofing</option>
+                                    <option value="Engineering: Renovation/Fit-out">Engineering: Renovation/Fit-out</option>
+                                    <option value="Multiple/Other">Multiple / Both Solar & CCTV</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-600 uppercase tracking-wide mb-2">Property Details / Message <span class="text-red-500">*</span></label>
+                                <textarea id="formMessage" rows="3" placeholder="Tell us about your current monthly bill, or what you want to protect..." required class="w-full px-5 py-4 rounded-xl border-2 border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:border-brand-amber transition-all resize-none font-medium"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-gradient-to-r from-brand-amber to-yellow-500 hover:from-yellow-400 hover:to-brand-amber text-brand-navy font-extrabold py-5 rounded-xl transition-all shadow-glow hover:shadow-2xl flex justify-center items-center gap-3 text-xl transform hover:-translate-y-1 mt-2">
+                                <span>Get My Free Quote</span> <i class="fas fa-arrow-right"></i>
+                            </button>
+                            <p class="text-center text-xs text-gray-400 mt-3"><i class="fas fa-lock mr-1"></i> Your information is 100% secure and routed directly to our WhatsApp & Email.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-gray-400 py-16 border-t border-gray-800 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-10 gap-6">
+                <div class="flex flex-col items-center md:items-start space-y-4">
+                     <div class="bg-white p-3 rounded-xl inline-block shadow-md">
+                         <img src="ChatGPT Image Jun 22, 2026, 12_27_03 PM.png" alt="Soluna Tech Services" class="h-12 w-auto">
+                     </div>
+                     <p class="text-sm text-gray-400 font-bold uppercase tracking-widest">Smart Power. Trusted Protection.</p>
+                </div>
+                
+                <div class="flex space-x-5">
+                    <a href="https://www.facebook.com/profile.php?id=61591037380366" target="_blank" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#1877F2] hover:text-white transition-all transform hover:scale-110 text-lg shadow-lg">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://wa.me/639610810538" target="_blank" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#25D366] hover:text-white transition-all transform hover:scale-110 text-xl shadow-lg">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="mailto:solunatechservices@gmail.com" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center hover:bg-red-500 hover:text-white transition-all transform hover:scale-110 text-lg shadow-lg">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="text-center md:flex md:items-center md:justify-between border-t border-gray-800 pt-8">
+                <p class="text-sm font-medium">&copy; 2026 Soluna Tech Services. All Rights Reserved.</p>
+                <div class="mt-4 md:mt-0">
+                    <a href="https://www.solunatechservices.net" class="text-brand-amber hover:text-yellow-400 text-sm font-bold tracking-widest transition-colors">WWW.SOLUNATECHSERVICES.NET</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            once: true, 
+            offset: 50, 
+        });
+
+        // Mobile Navigation Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 10) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+
+        // Solar Savings Calculator
+        function calculateSavings() {
+            const billInput = document.getElementById('billInput').value;
+            const bill = parseFloat(billInput);
+            const resultBox = document.getElementById('calcResultBox');
+            const resultText = document.getElementById('calcResult');
+
+            if (isNaN(bill) || bill <= 0) {
+                alert("Please enter a valid monthly bill amount to see your savings.");
+                return;
+            }
+
+            const minSavings = bill * 0.40;
+            const maxSavings = bill * 0.70;
+            const yearlySavings = maxSavings * 12;
+
+            const formatter = new Intl.NumberFormat('en-PH', { style: 'currency', currency: 'PHP' });
+
+            resultText.innerHTML = `You are losing money to the grid! With Soluna Tech, you could save up to <br><span class="font-extrabold text-green-700 text-3xl block mt-2 mb-2">${formatter.format(maxSavings)} / month</span> That's roughly <strong>${formatter.format(yearlySavings)}</strong> back in your pocket every year!`;
+            
+            resultBox.classList.remove('hidden');
+            setTimeout(() => {
+                resultBox.classList.add('opacity-100');
+            }, 50);
+        }
+
+        // Form Routing to WhatsApp and Email
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('formName').value;
+            const location = document.getElementById('formLocation').value;
+            const service = document.getElementById('formService').value;
+            const message = document.getElementById('formMessage').value;
+
+            const textContent = `*PRIORITY INQUIRY - Soluna Tech Services*%0A%0A*Name:* ${name}%0A*Location:* ${location}%0A*Target Service:* ${service}%0A*Message/Details:* ${message}`;
+
+            const whatsappUrl = `https://wa.me/639610810538?text=${textContent}`;
+            const emailUrl = `mailto:solunatechservices@gmail.com?subject=Priority Quote Request - ${service} - ${name}&body=Name: ${name}%0D%0ALocation: ${location}%0D%0AService: ${service}%0D%0AMessage:%0D%0A${message}`;
+
+            alert("Thank you! Redirecting you to our direct channels so our engineers can respond immediately.");
+
+            window.open(whatsappUrl, '_blank');
+
+            setTimeout(() => {
+                window.location.href = emailUrl;
+            }, 500);
+
+            document.getElementById('quoteForm').reset();
+        }
+    </script>
+</body>
+</html>
